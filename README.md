@@ -25,6 +25,10 @@ Diseño y construyo software con agentes de IA. Ellos aceleran la escritura del 
 - 🐜 **ANTNALYZER** (desarrollador principal del software): framework open source de IA y visión por computadora que cuantifica el forrajeo de hormigas cortadoras de hojas, desarrollado para la Facultad de Ciencias Agropecuarias de la UNER. Su modelo de detección y segmentación supera el **90% de mAP** y **redujo un 70% el tiempo de análisis manual**.
 - 🏠 **Servidor hogareño self-hosted:** Docker Compose, agentes de Jenkins y Gitea sobre hardware local y Raspberry Pi.
 
+### 🚧 Proyecto en curso
+
+- 👾 **TrashieGamesStudio:** mi estudio unipersonal de juegos de estética 8 bits, hechos con HTML, CSS y JavaScript. La idea es que corran directo en el navegador, sin instalar nada, y que se puedan sumar al celular como PWA. Acá no hay PRD ni Gantt: somos Claude y yo, jugando a crear juegos.
+
 ### 🛠️ Herramientas
 
 **IA y gestión**
