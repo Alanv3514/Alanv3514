@@ -27,7 +27,7 @@ Diseño y construyo software con agentes de IA. Ellos aceleran la escritura del 
 
 ### 🚧 Proyecto en curso
 
-- 👾 **TrashieGamesStudio:** mi estudio unipersonal de juegos de estética 8 bits, hechos con HTML, CSS y JavaScript. La idea es que corran directo en el navegador, sin instalar nada, y que se puedan sumar al celular como PWA. Acá no hay PRD ni Gantt: somos Claude y yo, jugando a crear juegos.
+- 👾 **[TrashieGamesStudio](https://trashiegames.com):** mi estudio unipersonal de juegos de estética 8 bits, hechos con HTML, CSS y JavaScript. La idea es que corran directo en el navegador, sin instalar nada, y que se puedan sumar al celular como PWA. Acá no hay PRD ni Gantt: somos Claude y yo, jugando a crear juegos. 🎮 **[Jugá gratis en trashiegames.com](https://trashiegames.com)**
 
 ### 🛠️ Herramientas
 
